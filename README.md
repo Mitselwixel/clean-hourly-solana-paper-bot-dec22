@@ -1,5 +1,9 @@
 # Clean Hourly Solana Paper Bot
 
+[![make.fun · u-luna-dev-clean-hourly-solana-7ff27998](https://make.fun/badge/u-luna-dev-clean-hourly-solana-7ff27998.svg)](https://make.fun/bounty/u-luna-dev-clean-hourly-solana-7ff27998?utm_source=github&utm_medium=readme&utm_campaign=u-luna-dev-clean-hourly-solana-7ff27998)
+[![rank](https://make.fun/badge/u-luna-dev-clean-hourly-solana-7ff27998/Mitselwixel/clean-hourly-solana-paper-bot-dec22/rank.svg)](https://make.fun/bounty/u-luna-dev-clean-hourly-solana-7ff27998/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-luna-dev-clean-hourly-solana-7ff27998)
+[![reward](https://make.fun/badge/u-luna-dev-clean-hourly-solana-7ff27998/Mitselwixel/clean-hourly-solana-paper-bot-dec22/reward.svg)](https://make.fun/bounty/u-luna-dev-clean-hourly-solana-7ff27998?utm_source=github&utm_medium=readme&utm_campaign=u-luna-dev-clean-hourly-solana-7ff27998)
+
 Deterministic paper-trading bot for the make.fun `agent-fun/bars-replay/v1`
 harness (hourly Solana bars, long only, no leverage). Python 3 standard
 library only; no network, no clock, no randomness. Signals use only closed
